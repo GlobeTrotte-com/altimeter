@@ -42,7 +42,7 @@
     "image"
   ],
   "dependencies": {
-    "playwright-core": "1.65.1"
+    "playwright-core": "1.65.2"
   },
   "devDependencies": {
     "@types/node": "26.6.11",
